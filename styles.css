@@ -1,0 +1,22 @@
+
+:root{
+  --bg:#0f1724; --card:#0b1220; --muted:#9aa6b2; --accent:#60a5fa;
+  --maxw:1000px;
+}
+*{box-sizing:border-box;}
+body{font-family:Arial, sans-serif; margin:0; background:#071026; color:#e6eef8;}
+.container{max-width:var(--maxw); margin:0 auto; padding:1rem;}
+.header-inner{display:flex; justify-content:space-between; align-items:center;}
+.logo-img{width:40px;}
+.name{font-size:1.1rem; font-weight:bold;}
+.main-nav a{margin-left:1rem; color:var(--muted); text-decoration:none;}
+.button{background:var(--accent); padding:6px 12px; border-radius:6px; color:#000;}
+.hero{text-align:left; padding:2rem 0;}
+.card{background:#0b1220; padding:1rem; margin:1rem 0; border-radius:10px;}
+.grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:1rem;}
+.skills-list{display:flex; flex-wrap:wrap; gap:0.5rem; list-style:none; padding:0;}
+.skills-list li{background:#111a2e; padding:6px 10px; border-radius:6px;}
+.site-footer{text-align:center; color:var(--muted); padding:1rem 0;}
+@media(max-width:700px){
+  .main-nav{display:none;}
+}
